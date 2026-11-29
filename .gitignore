@@ -1,0 +1,14 @@
+# VS Code builds extensionless executables in the repository root.
+/*
+!/*/
+!/*.*
+!/Makefile
+!/README
+!/LICENSE
+
+# Build outputs
+*.o
+*.out
+*.exe
+*.dSYM/
+__pycache__/
